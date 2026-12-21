@@ -1,0 +1,62 @@
+PRESTON HOLLOW - HOW TO EDIT
+============================
+
+FILES
+  index.html, about.html, borrowers.html, investors.html, impact.html,
+  news.html, news-story.html, featured-pages.html   the original pages (fixed)
+  connect.html     NEW - contact page (the "Connect" menu item used to go nowhere)
+  login.html       NEW - investor login page (demo)
+  css/layout.css   original styles (unchanged)
+  css/site.css     fixes for phones/tablets, hover states, forms, search, footer
+  js/site.js       search box, video pop-up, forms (jQuery is no longer needed)
+  images/web/      lighter .webp copies of the big photos the pages now use
+                   (the original .jpg files are still in images/)
+  _backup_before_cleanup/   the pages and css as they were before these fixes
+
+AFTER CHANGING site.css OR site.js
+  Bump the number on every page (site.css?v=2 -> ?v=3) so browsers load the new file.
+
+HEADER / MENU
+  The menu is repeated at the top of every page and again near the bottom (phone menu).
+  The current page's item has class="uk-active" (shows gold).
+  Pages that start on white (news-story, featured-pages) have body class "has-solid-header"
+  so the white logo sits on a navy bar.
+
+SEARCH (magnifying glass)
+  Opens a full-screen search. It searches the list of pages at the top of js/site.js -
+  add a line there when you add a page.
+
+FORMS (connect.html, login.html)
+  Both check required fields and then show a "demo" thank-you note.
+  To make the contact form really send:
+    1. Get a form endpoint (Formspree, Netlify Forms, your CRM...)
+    2. Put it in action="" on the <form class="... site-form" ...> tag
+    3. Remove the word data-demo from that tag.
+  Links like connect.html?topic=careers pre-select the "I am a..." dropdown
+  (topics: borrower, investor, careers, media, other).
+  login.html needs the real investor portal - point the form at it or link to it.
+
+VIDEOS (borrowers.html, featured-pages.html)
+  The play buttons open a pop-up. Put the embed link in data-video="" on the play link, e.g.
+    data-video="https://www.youtube.com/embed/VIDEO_ID?autoplay=1"
+  Empty data-video shows a "Lorem ipsum Video coming soon" box.
+
+ABOUT PAGE TEAM TABS
+  Executive / Credit / Finance / Legal / Trading / Origination each have a panel in
+  <ul class="uk-switcher ... team-switcher">, in the same order as the tabs.
+  Executive uses the five existing headshots; the other departments are
+  "Lorem ipsum Team Member" cards - swap in real names, titles and photos.
+
+PLACEHOLDERS TO FILL IN (search for "Lorem ipsum" and "Lorem")
+  - Footer contact block: address / phone          (every page)
+  - Connect page: address, phone, email (info@example.com)
+  - Footer social links point to "#"
+  - LinkedIn icon on the About page goes to linkedin.com - add the company page link
+  - Department team members on About
+  - Lorem ipsum copy, "Item 1-6" FAQ, 00/00/00 dates and "News Story Title" were
+    placeholders in the original design and are still there
+
+ACCORDION PHOTO EFFECT
+  On desktop the photo in the open accordion item pulls up over the rows (original design).
+  That effect is limited to accordions with class "services-acc", so the About FAQ
+  answers are no longer hidden. On phones the photo simply sits above the text.

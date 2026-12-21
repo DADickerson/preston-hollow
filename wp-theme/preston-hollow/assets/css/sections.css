@@ -1,0 +1,54 @@
+/* ==========================================================================
+   Preston Hollow - sections.css (WordPress theme additions, loaded last)
+   ========================================================================== */
+
+.skip-link:focus { position: fixed !important; top: 10px; left: 10px; z-index: 1000; width: auto; height: auto; clip: auto; margin: 0; padding: 10px 16px; background: #fff; color: var(--primary); }
+.admin-bar .header { top: 32px; }
+@media (max-width: 782px) { .admin-bar .header { top: 46px; } }
+.admin-bar.has-solid-header .header { top: 0; }
+
+/* headings that were h3/h4/div in the static pages but keep their look */
+.footer h2.uk-h4 { color: #fff; margin-top: 0; }
+.intro-text p:last-child { margin-bottom: 0; }
+.intro-text a { color: var(--primary); }
+.tile-title { color: #fff; font-family: inherit; font-weight: inherit; line-height: 1.35; }
+
+/* quote block: same look as the static h3 quote, no decorative quote mark */
+.quote-block blockquote.quote-text { margin: 0; padding: 0; border: 0; font-family: var(--secondary-font); font-size: 1.85em; line-height: 1.6; color: #fff; font-style: normal; }
+.quote-block blockquote.quote-text:before { display: none; }
+.quote-block .quote-cite { margin-top: 30px; font-family: var(--secondary-font); font-size: 1.85em; color: #fff; }
+@media (max-width: 959px) { .quote-block blockquote.quote-text, .quote-block .quote-cite { font-size: 1.35em; } }
+
+/* testimonial panel seal (was inline styles) */
+.testimonial-panel { overflow: hidden; }
+.testimonial-seal { position: absolute; top: 0; bottom: 0; margin: auto; max-width: none; }
+.testimonial-seal.is-right { right: -50%; opacity: .1; }
+.testimonial-seal.is-left { left: -50%; opacity: .3; }
+@media (max-width: 959px) { .testimonial-panel > .uk-width-2-3 { width: 85%; padding: 50px 0; } }
+
+/* investment cards link through to their page */
+.investment-cards .uk-cover-container { background-size: cover; background-position: center; }
+.investment-meta { color: var(--primary); letter-spacing: 2px; margin-bottom: 10px !important; }
+.partner-logo { display: block; margin: 0 auto; max-height: 90px; width: auto; }
+
+/* news */
+.news-tile .uk-position-cover.uk-background-primary { z-index: 0; }
+.news-card { color: inherit; height: 100%; }
+.news-card:hover { text-decoration: none; }
+.news-card .date { color: #6b778c; letter-spacing: 1px; font-size: .8rem; }
+.story-date { color: #6b778c; letter-spacing: 1px; margin-bottom: 6px; }
+.entry-content img { height: auto; }
+.uk-pagination > .uk-active > * { color: var(--primary); font-weight: 600; }
+
+/* team */
+.team-linkedin { color: var(--primary); margin-top: 6px; display: inline-block; }
+.team-linkedin:hover { color: var(--secondary); }
+
+/* contact form spam trap: hidden from people */
+.form-trap { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.contact-notes h4 { color: #fff; margin: 0 0 6px; }
+.contact-notes p { margin: 0 0 16px; }
+
+/* search page */
+.search-again .uk-input { background: #fff; border: 1px solid #c9cdd6; }
+.search-list h2 a:hover { color: var(--secondary) !important; text-decoration: none; }

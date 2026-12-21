@@ -1,0 +1,195 @@
+/* ==========================================================================
+   Preston Hollow - site.css
+   Loaded after layout.css. Keeps the original design; fixes phones/tablets,
+   broken pieces and adds hover states for the new working parts.
+   Colors: navy var(--primary) #143975   gold var(--secondary) #CBC19F
+   ========================================================================== */
+
+html { scroll-padding-top: 20px; }
+body { overflow-x: clip; background: #fff; }
+img { max-width: 100%; height: auto; }
+blockquote:before { background-image: url('../images/quote.png'); background-size: contain; }
+a:focus-visible, button:focus-visible, .uk-input:focus-visible { outline: 2px solid var(--secondary); outline-offset: 2px; }
+
+/* ---------- Buttons ---------- */
+.uk-button { transition: background-color .25s, color .25s, border-color .25s; }
+.uk-button-primary { background: var(--primary); color: #fff; }
+.uk-button-primary:hover, .uk-button-primary:focus { background: var(--secondary); color: var(--primary); text-decoration: none; }
+.uk-button-secondary { background: var(--secondary); color: var(--primary); }
+.uk-button-secondary:hover, .uk-button-secondary:focus { background: #fff; color: var(--primary); text-decoration: none; }
+.uk-text-primary { color: var(--primary) !important; }
+
+/* ---------- Header ---------- */
+.header { z-index: 10; }
+.header .uk-navbar-nav > li.uk-active > a { color: var(--secondary); }
+.header .search-toggle, .header .menu-toggle { color: #fff; transition: color .2s; }
+.header .search-toggle:hover, .header .menu-toggle:hover { color: var(--secondary); }
+.header .logo-link { display: block; }
+/* pages that start on white get a solid navy bar so the white logo shows */
+.has-solid-header .header { position: relative; background: var(--primary); }
+@media (min-width: 960px) and (max-width: 1199px) {
+	.header .logo { width: 200px; }
+	.header .uk-navbar-nav > li > a { padding: 0 7px; font-size: .9rem; }
+}
+@media (max-width: 959px) {
+	.header { padding: 14px 0; }
+	.header .logo { width: 190px; }
+	.header .uk-width-expand { text-align: right; }
+}
+@media (max-width: 389px) { .header .logo { width: 160px; } }
+
+.uk-offcanvas-bar .uk-nav-primary > li > a { font-family: var(--secondary-font); font-size: 1.6rem; padding: 8px 0; }
+.uk-offcanvas-bar .uk-nav-primary > li.uk-active > a, .uk-offcanvas-bar .uk-nav-primary > li > a:hover { color: var(--secondary); text-decoration: none; }
+
+/* ---------- Hero ---------- */
+@media (max-width: 959px) {
+	.hero .uk-position-center { position: absolute; top: 0; bottom: 0; left: 0; right: 0; transform: none; display: flex; align-items: center; padding: 100px 0 40px; }
+	.hero .uk-position-center > .uk-container-narrow { width: 100%; box-sizing: border-box; }
+	.hero .uk-width-3-4 { width: 100%; }
+	.hero .uk-text-large { font-size: 1.1rem; line-height: 1.5; }
+	.hero .uk-align-center { margin-left: auto !important; margin-right: auto !important; }
+}
+
+/* ---------- Headings on small screens ---------- */
+@media (max-width: 767px) {
+	.br-desk { display: none; }
+	.lh8 { line-height: 1.45em; }
+	.highlight { margin-left: -20px; }
+	h2 > .highlight { margin-left: 0; }
+}
+
+/* ---------- Accordions ----------
+   layout.css pulled every open accordion up by 107px (for the photo effect),
+   which hid the FAQ answers. The effect now only applies to the photo
+   accordions, and only on desktop. */
+.uk-accordion li.uk-open .uk-accordion-content { margin-bottom: 0; }
+.uk-accordion li.uk-open .uk-accordion-content .img-pull { margin-bottom: 0; top: auto; }
+.uk-accordion li .uk-accordion-title.uk-container-narrow { padding: 12px 20px; box-sizing: border-box; }
+.uk-accordion-title { transition: color .2s; }
+.uk-accordion li:not(.uk-open) .uk-accordion-title:hover { color: var(--primary); text-decoration: none; }
+@media (min-width: 960px) {
+	/* photo stays inside the open panel so the rows below stay clear and clickable */
+	.services-acc li.uk-open .uk-accordion-content { margin-top: 10px; padding-bottom: 30px; }
+	.services-acc .uk-accordion-content > .uk-grid { align-items: center; }
+	.services-acc .img-pull { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+}
+@media (max-width: 959px) {
+	.services-acc .uk-accordion-content > .uk-grid > div:first-child { display: none; }
+	.services-acc .uk-accordion-content > .uk-grid > * + * { margin-top: 20px; }
+	.services-acc .uk-accordion-content { padding-bottom: 20px; }
+	.services-acc .img-pull { display: block; width: 100%; max-height: 300px; object-fit: cover; }
+}
+.faq-acc li.uk-open { padding: 10px 20px; }
+.faq-acc li .uk-accordion-title { padding: 12px 20px; }
+.faq-acc li.uk-open .uk-accordion-title { padding: 2px 0 10px; }
+.faq-acc li.uk-open .uk-accordion-content { margin: 0 0 10px; }
+.faq-acc li.uk-open .uk-accordion-content p { color: #fff; }
+
+/* ---------- Image tiles (news, borrowers) ---------- */
+.tile-link, .video-link { transition: background-color .3s; }
+.tile-link:hover { background: rgba(20,57,117,.25); }
+.video-link:hover { background: rgba(0,0,0,.15); }
+.video-link + *, [class*="graphic-play"] { pointer-events: none; }
+.uk-cover-container img[src*="graphic-play"] { transition: transform .3s; }
+.uk-cover-container:hover img[src*="graphic-play"] { transform: scale(1.08); }
+@media (max-width: 959px) {
+	.uk-cover-container img[src*="graphic-play"] { width: 70px; }
+	.uk-overlay-gradient.uk-padding { padding: 20px; }
+}
+.news-card { overflow: hidden; transition: box-shadow .3s, transform .3s; }
+.news-card:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(20,57,117,.22); }
+.news-card img { display: block; width: 100%; }
+
+/* ---------- Video / testimonial rows ---------- */
+@media (max-width: 959px) {
+	.uk-grid-collapse > .uk-flex-middle > .uk-width-2-3 { width: 85%; padding: 50px 0; }
+}
+.video-dialog { padding: 0; background: #000; }
+.video-frame { width: min(90vw, 960px); aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; }
+.video-frame iframe { width: 100%; height: 100%; border: 0; }
+.video-placeholder { text-align: center; color: rgba(255,255,255,.75); }
+.video-placeholder p { margin: 12px 0 0; letter-spacing: 2px; text-transform: uppercase; font-size: .8rem; }
+
+/* ---------- About ---------- */
+@media (max-width: 959px) {
+	.quote-block .uk-overlay { background: rgba(20,57,117,.72); }
+	.quote-block .uk-float-right { float: none !important; width: auto; }
+	.quote-block > .uk-container { float: none !important; }
+	.quote-block h3 { font-size: 1.35em !important; }
+}
+.headshots h2 { font-size: 2em; }
+@media (max-width: 959px) {
+	.headshots h2 { font-size: 1.4em; }
+	.headshots .uk-padding { padding: 16px; }
+	.headshots p { letter-spacing: 1px; font-size: .62rem; }
+	.headshots .uk-hidden-hover { display: none; }
+}
+.uk-subnav > * > a:hover { color: var(--secondary); text-decoration: none; }
+@media (max-width: 639px) { .uk-subnav > * > :first-child { letter-spacing: 2px; margin: 0 6px; font-size: .9rem; } }
+.team-switcher { margin-left: auto !important; margin-right: auto !important; padding-left: 0; }
+.team-card { text-align: center; }
+.team-photo { aspect-ratio: 4 / 5; overflow: hidden; background: var(--light); }
+.team-photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .5s; }
+.team-card:hover .team-photo img { transform: scale(1.04); }
+.team-photo-empty { display: flex; align-items: center; justify-content: center; color: #9aa6ba; }
+.team-card h3 { font-size: 1.35em; }
+.linkedin-link img { vertical-align: middle; transition: opacity .2s; }
+.linkedin-link:hover img { opacity: .75; }
+
+/* sliders: keep the off-screen slides from widening the page */
+[uk-slider] { overflow: hidden; }
+
+/* sliders: dots in brand colors */
+.uk-dotnav > * > * { border-color: var(--primary); }
+.uk-dotnav > .uk-active > * { background: var(--primary); }
+
+/* ---------- News story / featured pages ---------- */
+.story-quote { margin-top: -3%; }
+.quote-mark { width: 120px; }
+@media (max-width: 959px) { .story-quote { margin-top: 0; } .quote-mark { width: 70px; } }
+.fact-list { margin-left: 0; }
+.fact-list > ::before { color: var(--secondary); }
+
+/* ---------- Forms (connect + login) ---------- */
+.site-form .uk-input, .site-form .uk-select, .site-form .uk-textarea { background: #fff; border: 1px solid #c9cdd6; transition: border-color .2s, box-shadow .2s; }
+.site-form .uk-input:focus, .site-form .uk-select:focus, .site-form .uk-textarea:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(20,57,117,.15); }
+.site-form .is-invalid { border-color: #b3261e !important; background: #fff7f6; }
+.site-form .uk-form-label { color: var(--primary); }
+.form-status { margin: 14px 0 0; padding: 10px 14px; font-size: .9rem; line-height: 1.4; }
+.form-status.is-ok { background: #eef5ee; color: #24572b; border-left: 4px solid #3b8a46; }
+.form-status.is-error { background: #fff3f2; color: #8e1f19; border-left: 4px solid #b3261e; }
+.contact-card { padding: 36px 32px; }
+.contact-card a { color: #fff; text-decoration: underline; text-decoration-color: var(--secondary); }
+.contact-card a:hover { color: var(--secondary); }
+.contact-card hr:before { left: 0; margin: 0; }
+.contact-card .uk-icon { color: var(--secondary); margin-right: 6px; }
+.login-card { max-width: 440px; box-shadow: 0 20px 50px rgba(20,57,117,.18); }
+.login-row label.remember { font-family: var(--primary-font); text-transform: none; letter-spacing: 0; font-size: .875rem; }
+@media (max-width: 959px) { .login-hero.uk-section-xlarge { padding-top: 150px; padding-bottom: 80px; } }
+
+/* ---------- Search ---------- */
+.site-search { background: rgba(20,57,117,.97); color: #fff; }
+.site-search .uk-search-input { color: #fff; border-bottom: 1px solid var(--secondary); font-family: var(--secondary-font); }
+.site-search .uk-search-input::placeholder { color: rgba(255,255,255,.55); }
+.site-search .uk-modal-close-full { background: transparent; color: #fff; }
+.search-results { margin-top: 30px; text-align: center; }
+.search-results a { color: #fff; font-size: 1.15rem; }
+.search-results a:hover { color: var(--secondary); text-decoration: none; }
+.search-results small { display: block; color: rgba(255,255,255,.6); font-size: .8rem; }
+@media (max-width: 639px) { .site-search .uk-search-large .uk-search-input { font-size: 1.8rem; } }
+
+/* ---------- Footer ---------- */
+.footer a { color: #fff; }
+.footer a:hover { color: var(--secondary); text-decoration: none; }
+.footer h4 { color: #fff; }
+.footer p, .footer li { color: rgba(255,255,255,.75); }
+.footer .uk-icon-button { background: rgba(255,255,255,.1); color: #fff; transition: background-color .2s, color .2s; }
+.footer .uk-icon-button:hover { background: var(--secondary); color: var(--primary); }
+.footer-links a { color: rgba(255,255,255,.85); }
+.footer-bottom { margin-top: 60px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.15); text-align: center; color: rgba(255,255,255,.6); letter-spacing: 1px; }
+.footer-bottom .sep { margin: 0 8px; opacity: .5; }
+@media (max-width: 959px) {
+	.footer.uk-section-large { padding: 60px 0; }
+	.footer .uk-width-expand\@m { text-align: center; }
+}
+@media (max-width: 479px) { .footer-bottom .sep { display: block; height: 4px; visibility: hidden; } }

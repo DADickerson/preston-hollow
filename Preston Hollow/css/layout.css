@@ -1,0 +1,288 @@
+
+/* Table of Content
+==================================================
+	#Site Variables
+	#Site Styles
+	#UIKit Styles
+	#Page Styles
+	#Media Queries
+	#Font-Face */
+	
+
+/* #Site Variables
+================================================== */
+:root {
+  --primary: #143975;
+  --secondary: #CBC19F;
+  --light: #E2E2E2;
+  --dark: #000000;
+  --white: #ffffff;
+  --text: #000000;
+  --navigation: #ffffff;
+  
+  --primary-font: 'Avenir', Arial, sans-serif;
+  --secondary-font: 'Bodoni', 'Times New Roman', 'Times', serif; 
+}
+
+
+/* #Site Styles
+================================================== */
+*				{ outline:none; }
+html, body		{ color:var(--text); font-size:16px; font-weight:300; font-family:var(--primary-font); line-height:1.5rem; }
+
+.aligncenter 	{ text-align:center; }
+.alignleft		{ text-align:left; }
+.alignright		{ text-align:right; }
+	img.aligncenter { float:none; display:block; margin:0 auto 15px; }
+	img.alignleft	{ float:left; margin-right:15px; }
+	img.alignright	{ float:right; margin-left:15px; }
+
+.w900 			{ font-weight:900; }
+.w800				{ font-weight:800; }
+.w700				{ font-weight:700; }
+.w600				{ font-weight:600; }
+.w500				{ font-weight:500; }
+.w400				{ font-weight:400; }
+.w300				{ font-weight:300; }
+.w200				{ font-weight:200; }
+.w100				{ font-weight:100; }
+
+.font6			{ font-size:0.625em; }
+.font7			{ font-size:0.750em; }
+.font8			{ font-size:0.875em; }
+.font10			{ font-size:1.0em; }
+.font12			{ font-size:1.2em; }
+.font15			{ font-size:1.5em; }
+.font18			{ font-size:1.8em; }
+.font20			{ font-size:2.0em; }
+.font25			{ font-size:2.5em; }
+.font30			{ font-size:3.0em; }
+.font35			{ font-size:3.5em; }
+.font40			{ font-size:4.0em; }
+.font45			{ font-size:4.5em; }
+
+.s1				{ letter-spacing:1px; }
+.s2				{ letter-spacing:2px; }
+.s3				{ letter-spacing:3px; }
+.s4				{ letter-spacing:4px; }
+.s5				{ letter-spacing:5px; }
+.s6				{ letter-spacing:6px; }
+.s7				{ letter-spacing:7px; }
+.s8				{ letter-spacing:8px; }
+
+.lh0			{ line-height:1em; }
+.lh1			{ line-height:1.1em; }
+.lh2			{ line-height:1.2em; }
+.lh3			{ line-height:1.3em; }
+.lh4			{ line-height:1.4em; }
+.lh5			{ line-height:1.5em; }
+.lh8			{ line-height:1.8em; }
+.lh20			{ line-height:2.0em; }
+.lh25			{ line-height:2.5em; }
+
+h1, h2, h3, h4, h5, .uk-h1, .uk-h2, .uk-h3, .uk-h4, .uk-h5	{ font-family:var(--secondary-font); color:inherit; font-weight:400; line-height:1.2em; letter-spacing:-1px; }
+
+h1, .uk-h1				{ font-size:3.500em; }
+h2, .uk-h2				{ font-size:2.250em; }
+h3, .uk-h3				{ font-size:1.500em; }
+h4, .uk-h4				{ font-size:1.000em; font-family:var(--primary-font); text-transform:uppercase; letter-spacing:1px; }
+h5, .uk-h5				{ font-size:0.775em; font-family:var(--primary-font); text-transform:uppercase; letter-spacing:1px; }
+
+h4 + h2 					{ margin-top:-10px; }
+
+em 								{ font-style:normal; color:var(--secondary); }
+
+b, strong, .uk-text-bold	{ font-weight:800; }
+
+a, .uk-link		{ color:var(--primary); }
+	a:hover, .uk-link:hover { color:inherit; text-decoration:underline; }
+
+hr { position:relative; background:none; border:0; margin:10px 0; }
+	hr:before { content:''; position:absolute; bottom:0; left:0; right:0; width:75px; height:2px; background:var(--secondary); margin:0 auto; }
+	
+.line {
+		display: block;
+		width: 15%;
+		height: 2px;
+		border: 0;
+		border-top: 1px solid #CBC19F;
+		margin: 1em 0;
+		padding: 0;
+	}
+
+.font-secondary { font-family:var(--secondary-font); }
+
+blockquote { padding:0 5%; color:inherit; font-style:normal; position:relative; }
+	blockquote:before { content:''; position:absolute; top:0; left:-50px; width:70px; height:66px; background:url('../images/quote.svg') top left no-repeat; background-size:cover; }
+	blockquote p { font-size:1.75em; font-weight:300; line-height:1.3em; }
+	blockquote cite { display:inline-block; font-style:normal; font-size:1.3rem; line-height:1.2em; margin-top:50px; opacity:.6; }
+	blockquote cite:before { content:'- '; }
+
+label { font-size:.775em; font-family:var(--secondary-font); letter-spacing:2px; text-transform:uppercase; color:var(--dark); }
+
+/* #UIKit Styles
+================================================== */
+.uk-container-wide		{ padding:0 3%; }
+.uk-container-narrow	{ max-width:1000px; padding:0 20px; margin:0 auto; } 
+
+.uk-background-muted { background:var(--light); }
+
+.uk-text-light		{ color:var(--light) !important; }
+.uk-text-dark 		{ color:var(--dark) !important; }
+.uk-text-contrast	{ color:var(--white) !important; }
+
+.uk-text-small { font-size:.75rem; }
+.uk-width-1-1			{ width:100%; }
+
+.uk-section-dark, .uk-background-dark { background:var(--dark); color:var(--white); }
+
+.uk-button { font-family:var(--primary-font); font-weight:300; font-size:.875rem; padding:0px 25px; letter-spacing:2px }
+.uk-button-text { padding:0; color:var(--secondary); font-size:1rem; font-weight:300; }
+
+.uk-overlay-primary { background:rgba(20,57,117,.75); }
+.uk-overlay-gradient { background: rgb(0,0,0); background: linear-gradient(0deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%); color:var(--white); }
+
+.uk-accordion { border-top:1px solid var(--secondary); }
+	.uk-accordion>:nth-child(n+2) { margin-top:0; }
+	.uk-accordion li { border-bottom:1px solid var(--secondary); }
+	.uk-accordion li .uk-accordion-title { padding:10px 0; }
+	.uk-accordion li.uk-open { background:var(--primary); color:var(--white); padding:10px 0; }
+	.uk-accordion li.uk-open .uk-accordion-title { color:var(--white); }
+
+	.uk-accordion li.uk-open .uk-accordion-content { margin-bottom:-107px; }
+	.uk-accordion li.uk-open .uk-accordion-content .img-pull { margin-bottom:-60px; top:-107px; position:relative; }
+
+.uk-subnav>*>:first-child { font-size:1rem; font-weight:300; letter-spacing:4px; color:var(--primary); padding:10px 0; margin:0 10px; }
+	.uk-subnav>.uk-active>a { font-weight:600; color:var(--primary); position:relative; }
+	.uk-subnav>.uk-active>a:before { content:''; position:absolute; bottom:0; left:0; width:100%; height:1px; background:var(--secondary); }
+
+/* #Page Styles
+================================================== */
+
+.header { position:absolute; top:0; left:0; z-index:1; width:100%; padding:10px 0; color:var(--white); }
+	.header .logo { width:250px; }
+	.header .uk-navbar-nav>li>a { font-family:var(--primary-font); font-weight:500; font-size:1rem; letter-spacing:1px; color:var(--white); text-transform:inherit; }
+	.header .uk-navbar-nav>li>a:hover { color:var(--secondary); }
+
+.underline { display:inline-block; position:relative; }
+	.underline:before { content:''; position:absolute; left:0; bottom:-5px; height:2px; width:100%; background:var(--secondary); }
+
+.highlight { position:relative; display:inline-block; padding:5px 20px; margin:0 0 10px -20px; color:var(--white); z-index:1; line-height:1.2em; }
+	h2 > .highlight { margin:0px; }
+	.highlight:before { content:''; position:absolute; top:0; left:0; width:100%; height:100%;  background:var(--primary); z-index:-1; }
+
+.overlay-multiply { background-color:rgba(20,57,117,.45); background-blend-mode: multiply; background-size:cover; }
+.overlay-contain { background-color:rgba(0, 0, 0, 0); background-blend-mode: multiply; background-size:cover; }
+
+.date { font-size:.7rem; font-weight:600; text-transform:uppercase; display:inline-block; border-bottom:2px solid var(--secondary); leter-spaing:2px; margin-bottom:15px; }
+
+/* #Media Queries
+================================================== */
+	@media only screen and (max-width: 1399px) {}
+
+	/* Smaller than standard 960 (devices and browsers) */
+	@media only screen and (max-width: 959px) {
+		h1, .uk-h1 { font-size:2.50em; }
+		h2, .uk-h2 { font-size:2.00em; }
+		h3, .uk-h3 { font-size:1.50em; }
+		h4, .uk-h4 { font-size:1.25em; }
+	}
+
+	/* Tablet Portrait size to standard 960 (devices and browsers) */
+	@media only screen and (min-width: 768px) and (max-width: 959px) {}
+
+	/* All Mobile Sizes (devices and browser) */
+	@media only screen and (max-width: 767px) {
+		html, body { font-size:14px; }
+
+		h1, .uk-h1 { font-size:2.0em; }
+		h2, .uk-h2 { font-size:1.8em; }
+		h3, .uk-h3 { font-size:1.4em; }
+		h4, .uk-h4 { font-size:1.0em; }
+
+
+	}
+
+	/* Mobile Landscape Size to Tablet Portrait (devices and browsers) */
+	@media only screen and (min-width: 480px) and (max-width: 767px) {}
+
+	/* Mobile Portrait Size to Mobile Landscape Size (devices and browsers) */
+	@media only screen and (max-width: 479px) {}
+
+
+/* #Font-Face
+================================================== */
+/* 	This is the proper syntax for an @font-face file
+		Just create a "fonts" folder at the root,
+		copy your FontName into code below and remove
+		comment brackets */
+
+@font-face {
+    font-family: 'Avenir';
+    src: url('../fonts/AvenirNextCyr-Heavy.woff2') format('woff2'),
+        url('../fonts/AvenirNextCyr-Heavy.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Avenir';
+    src: url('../fonts/AvenirNextCyr-Bold.woff2') format('woff2'),
+        url('../fonts/AvenirNextCyr-Bold.woff') format('woff');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Avenir';
+    src: url('../fonts/AvenirNextCyr-Medium.woff2') format('woff2'),
+        url('../fonts/AvenirNextCyr-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Avenir';
+    src: url('../fonts/AvenirNextCyr-Demi.woff2') format('woff2'),
+        url('../fonts/AvenirNextCyr-Demi.woff') format('woff'),
+        url('../fonts/AvenirNextCyr-Demi.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Avenir';
+    src: url('../fonts/AvenirNextCyr-Regular.woff2') format('woff2'),
+        url('../fonts/AvenirNextCyr-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Bodoni';
+    src: url('../fonts/BodoniModa72pt-BookItalic.woff2') format('woff2'),
+        url('../fonts/BodoniModa72pt-BookItalic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bodoni';
+    src: url('../fonts/BodoniModa72pt-Book.woff2') format('woff2'),
+        url('../fonts/BodoniModa72pt-Book.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/*	@font-face {
+	    font-family: 'FontName';
+	    src: url('../fonts/FontName.eot');
+	    src: url('../fonts/FontName.eot?iefix') format('eot'),
+	         url('../fonts/FontName.woff') format('woff'),
+	         url('../fonts/FontName.ttf') format('truetype'),
+	         url('../fonts/FontName.svg#webfontZam02nTh') format('svg');
+	    font-weight: normal;
+	    font-style: normal; }
+*/

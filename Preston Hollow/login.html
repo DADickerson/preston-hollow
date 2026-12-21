@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<!-- Basic Page Needs
+  	================================================== -->
+	<meta charset="utf-8">
+	<title>Login | Preston Hollow Community Capital</title>
+	<meta name="description" content="Investor login for Preston Hollow Community Capital.">
+
+	<!-- Mobile Specific Metas
+  	================================================== -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#143975">
+
+	<!-- Favicons
+	================================================== -->
+	<link rel="icon" type="image/png" href="images/favicon.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+	<!-- CSS & Scripts
+  	================================================== -->
+	<link rel="stylesheet" href="css/uikit.min.css" />
+	<link rel="stylesheet" href="css/layout.css" />
+	<link rel="stylesheet" href="css/site.css?v=2" />
+
+	<script src="js/uikit.min.js"></script>
+	<script src="js/uikit-icons.min.js"></script>
+	<script src="js/site.js?v=2" defer></script>
+
+</head>
+<body class="page-login">
+
+<!-- Header
+================================================== -->
+<div class="header">
+	<div class="uk-container">
+
+		<div class="uk-flex-middle" uk-grid>
+			<div class="uk-width-auto">
+				<a href="index.html" class="logo-link"><img src="images/logo.png" class="logo" alt="Preston Hollow Community Capital" width="596" height="135" /></a>
+			</div>
+
+			<div class="uk-width-expand">
+				<nav class="uk-navbar-container uk-navbar-transparent uk-visible@m" uk-navbar aria-label="Main">
+				    <div class="uk-navbar-right">
+				        <ul class="uk-navbar-nav">
+					<li><a href="about.html">About</a></li>
+					<li><a href="borrowers.html">Borrowers</a></li>
+					<li><a href="investors.html">Investors</a></li>
+					<li><a href="impact.html">Impact</a></li>
+					<li><a href="news.html">News</a></li>
+					<li><a href="connect.html">Connect</a></li>
+					<li class="uk-active"><a href="login.html">Login</a></li>
+				        </ul>
+				    </div>
+				</nav>
+
+				<a href="#offcanvas-nav-primary" class="uk-hidden@m uk-text-contrast menu-toggle" uk-icon="icon: menu; ratio: 1.6" uk-toggle aria-label="Open menu"></a>
+			</div>
+
+			<div class="uk-width-auto">
+				<a href="#site-search" class="search-toggle" uk-icon="icon: search" uk-toggle aria-label="Search the site"></a>
+			</div>
+		</div>
+
+	</div>
+</div>
+
+<!-- Title
+================================================== -->
+<div class="uk-section uk-section-xlarge uk-section-default uk-background-cover uk-text-contrast uk-position-relative login-hero" style="background-image:url('images/web/bg-title2.webp');">
+	<div class="uk-position-cover uk-overlay uk-overlay-primary"></div>
+
+	<div class="uk-container uk-position-relative">
+		<h1 class="uk-text-center">Investor <span class="underline">Login</span></h1>
+	</div>
+</div>
+
+
+<!-- Login
+================================================== -->
+<div class="uk-section uk-section-default uk-background-cover" style="background-image:url('images/web/bg-pattern.webp');">
+	<div class="uk-container-narrow">
+		<div class="login-card uk-card uk-card-default uk-card-body uk-margin-auto">
+			<h2 class="uk-text-primary uk-margin-small-bottom">Welcome Back</h2>
+			<p class="font8 uk-margin-remove-top">Sign in to view your investment reports and documents.</p>
+
+			<!-- TODO: connect this form to the investor portal, then remove data-demo -->
+			<form class="uk-form-stacked site-form" action="#" method="post" data-demo data-demo-message="Demo only: the investor portal is not connected yet." novalidate>
+				<div class="uk-margin">
+					<label class="uk-form-label" for="l-email">Email *</label>
+					<input class="uk-input" id="l-email" name="email" type="email" autocomplete="username" required>
+				</div>
+				<div class="uk-margin">
+					<label class="uk-form-label" for="l-pass">Password *</label>
+					<input class="uk-input" id="l-pass" name="password" type="password" autocomplete="current-password" required>
+				</div>
+				<div class="uk-margin uk-flex uk-flex-between uk-flex-middle uk-flex-wrap login-row">
+					<label class="remember"><input class="uk-checkbox" type="checkbox" name="remember"> Remember me</label>
+					<a href="connect.html?topic=investor" class="font8">Forgot password?</a>
+				</div>
+				<button type="submit" class="uk-button uk-button-primary uk-width-1-1">Sign In</button>
+				<p class="form-status" role="status" hidden></p>
+			</form>
+
+			<p class="font8 uk-text-center uk-margin-medium-top uk-margin-remove-bottom">Not an investor yet? <a href="connect.html?topic=investor">Get in touch</a></p>
+		</div>
+	</div>
+</div>
+
+<!-- Footer
+================================================== -->
+<div class="uk-section uk-section-large uk-section-primary footer">
+	<div class="uk-container">
+
+		<div uk-grid>
+			<div class="uk-width-1-3@m">
+				<a href="index.html"><img src="images/logo-alt.png" width="200" height="130" alt="Preston Hollow Community Capital" class="uk-align-center" loading="lazy" /></a>
+
+				<!-- TODO: add the real social media links -->
+				<ul class="uk-iconnav uk-flex-center">
+				    <li><a href="#" class="uk-icon-button" uk-icon="instagram" aria-label="Instagram"></a></li>
+				    <li><a href="#" class="uk-icon-button" uk-icon="facebook" aria-label="Facebook"></a></li>
+				    <li><a href="#" class="uk-icon-button" uk-icon="twitter" aria-label="Twitter / X"></a></li>
+				    <li><a href="#" class="uk-icon-button" uk-icon="youtube" aria-label="YouTube"></a></li>
+				</ul>
+			</div>
+
+			<div class="uk-width-expand@m">
+				<div class="uk-child-width-1-2 uk-child-width-expand@m" uk-grid>
+					<div>
+						<h4>Who We Are</h4>
+						<p class="font8">A team dedicated to strengthening communities across the U.S. - with the capital to make it possible.</p>
+					</div>
+					<div>
+						<h4>Explore</h4>
+						<ul class="uk-list uk-list-collapse font8 footer-links">
+							<li><a href="about.html">About</a></li>
+							<li><a href="borrowers.html">Borrowers</a></li>
+							<li><a href="investors.html">Investors</a></li>
+							<li><a href="impact.html">Impact</a></li>
+						</ul>
+					</div>
+					<div>
+						<h4>Stay Informed</h4>
+						<ul class="uk-list uk-list-collapse font8 footer-links">
+							<li><a href="news.html">News</a></li>
+							<li><a href="featured-pages.html">Featured Investments</a></li>
+							<li><a href="about.html#careers">Careers</a></li>
+							<li><a href="login.html">Investor Login</a></li>
+						</ul>
+					</div>
+					<div>
+						<h4>Contact</h4>
+						<!-- TODO: office address, phone and email -->
+						<p class="font8">Street Address<br />City, ST 00000<br /><a href="tel:+10000000000">(000) 000-0000</a></p>
+						<p class="font8"><a href="connect.html">Send us a message &rsaquo;</a></p>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="footer-bottom font7">
+			&copy; <span data-current-year>2026</span> Preston Hollow Community Capital. All rights reserved.
+			<span class="sep">|</span> Site Design <a href="https://dzignz.me" target="_blank" rel="noopener">D-Zignz</a>
+		</div>
+
+	</div>
+</div>
+
+
+<div id="offcanvas-nav-primary" uk-offcanvas="overlay: true; flip: true">
+    <div class="uk-offcanvas-bar uk-background-dark uk-flex uk-flex-column">
+        <button class="uk-offcanvas-close" type="button" uk-close aria-label="Close menu"></button>
+
+        <ul class="uk-nav uk-nav-primary uk-nav-center uk-margin-auto-vertical">
+            <li><a href="about.html">About</a></li>
+            <li><a href="borrowers.html">Borrowers</a></li>
+            <li><a href="investors.html">Investors</a></li>
+            <li><a href="impact.html">Impact</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="connect.html">Connect</a></li>
+            <li class="uk-active"><a href="login.html">Login</a></li>
+        </ul>
+
+    </div>
+</div>
+
+<!-- Site search (pages are listed in js/site.js) -->
+<div id="site-search" class="uk-modal-full" uk-modal>
+	<div class="uk-modal-dialog uk-flex uk-flex-center uk-flex-middle site-search" uk-height-viewport>
+		<button class="uk-modal-close-full" type="button" uk-close aria-label="Close search"></button>
+		<form class="uk-search uk-search-large uk-width-xlarge" role="search" action="#" onsubmit="return false">
+			<label for="site-search-input" class="uk-hidden">Search</label>
+			<input id="site-search-input" class="uk-search-input uk-text-center" type="search" placeholder="Search..." autocomplete="off">
+			<ul class="uk-list search-results" aria-live="polite"></ul>
+		</form>
+	</div>
+</div>
+
+<!-- Video pop-up: put the real video link in data-video on each play button -->
+<div id="video-modal" class="uk-flex-top" uk-modal>
+	<div class="uk-modal-dialog uk-width-auto uk-margin-auto-vertical video-dialog">
+		<button class="uk-modal-close-outside" type="button" uk-close aria-label="Close video"></button>
+		<div class="video-frame">
+			<div class="video-placeholder">
+				<span uk-icon="icon: play-circle; ratio: 3"></span>
+				<p>Video coming soon</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+</body>
+</html>
